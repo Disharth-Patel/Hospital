@@ -320,7 +320,7 @@ https://github.com/Disharth-Patel
 
 LinkedIn:
 ```
-https://linkedin.com/in/Disharth-Patel
+https://linkedin.com/in/disharth-patel
 ```
 
 ---
